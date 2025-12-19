@@ -1,0 +1,391 @@
+{
+    "fly": [
+        {
+            "id": 1,
+            "image": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=60",
+            "name": "Istanbul, Turkey",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Resorts"
+        },
+        {
+            "id": 2,
+            "image": "https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=800&q=60",
+            "name": "Dubai, UAE",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Tours"
+        },
+        {
+            "id": 3,
+            "image": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=60",
+            "name": "Paris, France",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Resorts"
+        },
+        {
+            "id": 4,
+            "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=60",
+            "name": "New York, USA",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Apartments"
+        },
+        {
+            "id": 5,
+            "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=800&q=60",
+            "name": "London, UK",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Hostels"
+        },
+        {
+            "id": 6,
+            "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60",
+            "name": "Tokyo, Japan",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Ryokans"
+        },
+        {
+            "id": 7,
+            "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=60",
+            "name": "Rome, Italy",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Resorts"
+        },
+        {
+            "id": 8,
+            "image": "https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba?auto=format&fit=crop&w=800&q=60",
+            "name": "Bali, Indonesia",
+            "plans": "Flights",
+            "plans2": "Villas",
+            "plans3": "Resorts"
+        },
+        {
+            "id": 9,
+            "image": "https://images.unsplash.com/photo-1523475472560-d2df97ec485c?auto=format&fit=crop&w=800&q=60",
+            "name": "Bangkok, Thailand",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Spas"
+        },
+        {
+            "id": 10,
+            "image": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=60",
+            "name": "Sydney, Australia",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Tours"
+        },
+        {
+            "id": 11,
+            "image": "https://images.unsplash.com/photo-1506045412240-22980140a405?auto=format&fit=crop&w=800&q=60",
+            "name": "Toronto, Canada",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Motels"
+        },
+        {
+            "id": 12,
+            "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=60",
+            "name": "Madrid, Spain",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Apartments"
+        },
+        {
+            "id": 13,
+            "image": "https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=800&q=60",
+            "name": "Berlin, Germany",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Hostels"
+        },
+        {
+            "id": 14,
+            "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=60",
+            "name": "Vienna, Austria",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Resorts"
+        },
+        {
+            "id": 15,
+            "image": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=60",
+            "name": "Singapore",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Resorts"
+        },
+        {
+            "id": 16,
+            "image": "https://images.unsplash.com/photo-1518684079-d36c7c2efb7f?auto=format&fit=crop&w=800&q=60",
+            "name": "Moscow, Russia",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Spas"
+        },
+        {
+            "id": 17,
+            "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=60",
+            "name": "Los Angeles, USA",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Tours"
+        },
+        {
+            "id": 18,
+            "image": "https://images.unsplash.com/photo-1494475673543-6a6a27143b22?auto=format&fit=crop&w=800&q=60",
+            "name": "Amsterdam, Netherlands",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Hostels"
+        },
+        {
+            "id": 19,
+            "image": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=800&q=60",
+            "name": "Seoul, South Korea",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Spa Resorts"
+        },
+        {
+            "id": 20,
+            "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=60",
+            "name": "Zurich, Switzerland",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Resorts"
+        },
+        {
+            "id": 21,
+            "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=800&q=60",
+            "name": "Cairo, Egypt",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Guides"
+        },
+        {
+            "id": 22,
+            "image": "https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef?auto=format&fit=crop&w=800&q=60",
+            "name": "Doha, Qatar",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Luxury"
+        },
+        {
+            "id": 23,
+            "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=60",
+            "name": "Rio, Brazil",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Beach Resorts"
+        },
+        {
+            "id": 24,
+            "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=800&q=60",
+            "name": "Cape Town, South Africa",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Safaris"
+        },
+        {
+            "id": 25,
+            "image": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=60",
+            "name": "Hanoi, Vietnam",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Spas"
+        },
+        {
+            "id": 26,
+            "image": "https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=800&q=60",
+            "name": "Osaka, Japan",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Ryokans"
+        },
+        {
+            "id": 27,
+            "image": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=60",
+            "name": "Melbourne, Australia",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Tours"
+        },
+        {
+            "id": 28,
+            "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=800&q=60",
+            "name": "Edinburgh, UK",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Castles"
+        },
+        {
+            "id": 29,
+            "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=60",
+            "name": "Florence, Italy",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Museums"
+        },
+        {
+            "id": 30,
+            "image": "https://images.unsplash.com/photo-1500048993959-d4f47a9c4d77?auto=format&fit=crop&w=800&q=60",
+            "name": "Munich, Germany",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Hostels"
+        },
+        {
+            "id": 31,
+            "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=60",
+            "name": "Budapest, Hungary",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Baths"
+        },
+        {
+            "id": 32,
+            "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60",
+            "name": "Oslo, Norway",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Cabins"
+        },
+        {
+            "id": 33,
+            "image": "https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=800&q=60",
+            "name": "Stockholm, Sweden",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Condos"
+        },
+        {
+            "id": 34,
+            "image": "https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba?auto=format&fit=crop&w=800&q=60",
+            "name": "Phuket, Thailand",
+            "plans": "Flights",
+            "plans2": "Villas",
+            "plans3": "Beach Resorts"
+        },
+        {
+            "id": 35,
+            "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=60",
+            "name": "Chicago, USA",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Suites"
+        },
+        {
+            "id": 36,
+            "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=60",
+            "name": "Lisbon, Portugal",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Apartments"
+        },
+        {
+            "id": 37,
+            "image": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=800&q=60",
+            "name": "Seville, Spain",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Hostels"
+        },
+        {
+            "id": 38,
+            "image": "https://images.unsplash.com/photo-1506045412240-22980140a405?auto=format&fit=crop&w=800&q=60",
+            "name": "Warsaw, Poland",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Suites"
+        },
+        {
+            "id": 39,
+            "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=800&q=60",
+            "name": "Athens, Greece",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Resorts"
+        },
+        {
+            "id": 40,
+            "image": "https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef?auto=format&fit=crop&w=800&q=60",
+            "name": "Helsinki, Finland",
+            "plans": "Flights",
+            "plans2": "Hotels",
+            "plans3": "Cabins"
+        }
+    ],
+    "swiper": [
+        {
+            "id": 1,
+            "name": "“A real sense of community, nurtured.”",
+            "infa": "Really appreciate the help and support from the staff during these tough times. Everyone was kind and ready to help whenever needed.",
+            "categoriya": "Olga",
+            "img": "https://images.unsplash.com/photo-1544723795-3fb6469f5b39"
+        },
+        {
+            "id": 2,
+            "name": "“The facilities are superb. Clean, slick, bright.”",
+            "infa": "The place is always clean and bright. Staff members always make sure everything is in top condition. Truly impressive service.",
+            "categoriya": "Thomas",
+            "img": "https://images.unsplash.com/photo-1603415526960-f7e0328c63b1"
+        },
+        {
+            "id": 3,
+            "name": "“Made my stay extremely comfortable.”",
+            "infa": "Staff were extremely supportive and responsive. I felt comfortable from day one, and communication was always smooth.",
+            "categoriya": "Eliot",
+            "img": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e"
+        },
+        {
+            "id": 4,
+            "name": "“Exceptional support and friendly environment.”",
+            "infa": "The environment feels friendly and welcoming. The team went above and beyond to make sure I had everything I needed.",
+            "categoriya": "Marta",
+            "img": "https://images.unsplash.com/photo-1520813792240-56fc4a3765a7"
+        },
+        {
+            "id": 5,
+            "name": "“One of the best living experiences I've had.”",
+            "infa": "Very efficient staff, comfortable rooms, and great facilities. I would definitely recommend this place to anyone.",
+            "categoriya": "Jason",
+            "img": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e"
+        }
+    ],
+    "from": [
+        {
+            "id":1,
+            "bg_img":"https://media.istockphoto.com/id/1479236731/video/4k-footage-time-lapse-of-crowded-commuter-people-and-pedestrian-walking-on-the-princes-bridge.jpg?s=640x640&k=20&c=yEXAxsWwHdcNBclkrEmrtGkUCh2zBVtmj9s5Rb08M-M=",
+            "title":"Melbourne",
+            "prise":"700$",
+            "malumot":"An amazing journey"
+        },
+        {
+            "id":2,
+            "bg_img":"https://images.unsplash.com/photo-1502602898657-3e91760cbb34",
+            "title":"Paris",
+            "prise":"600$",
+            "malumot":"A Paris Adventure"
+        },
+        {
+            "id":3,
+            "bg_img":"https://images.unsplash.com/photo-1505761671935-60b3a7427bad",
+            "title":"London",
+            "prise":"350$",
+            "malumot":"London eye adventure"
+        },
+        {
+            "id":4,
+            "bg_img":"https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1",
+            "title":"Columbia",
+            "prise":"700$",
+            "malumot":"Amazing streets"
+        }
+    ]
+}
